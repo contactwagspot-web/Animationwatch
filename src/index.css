@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-primary: #050505;
+    --bg-charcoal: #0d0d10;
+    --bg-elevated: #141418;
+    --text-primary: #f5f3ee;
+    --text-muted: #9e9b93;
+    --accent-gold: #c8a464;
+    --accent-gold-bright: #e4c98e;
+    --border-hairline: rgba(245, 243, 238, 0.1);
+  }
+
+  html {
+    background-color: #050505;
+    color: #f5f3ee;
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #050505;
+    color: #f5f3ee;
+    overflow-x: hidden;
+  }
+}
+
+.font-editorial {
+  font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+.font-sans-luxury {
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.font-mono-specs {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Luxury scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(200, 164, 100, 0.3);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(200, 164, 100, 0.55);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

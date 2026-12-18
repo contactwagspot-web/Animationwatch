@@ -1,0 +1,6 @@
+{
+  "name": "CHRONOS — Swiss Mechanical Horology",
+  "description": "CHRONOS luxury Swiss mechanical watchmaking experience featuring a scroll-driven exploded caliber showcase, signature timepieces, and private concierge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
